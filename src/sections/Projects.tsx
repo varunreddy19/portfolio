@@ -7,6 +7,7 @@ import { Badge } from '@/components/ui/badge';
 gsap.registerPlugin(ScrollTrigger);
 
 const Projects = () => {
+  const baseUrl = import.meta.env.BASE_URL;
   const sectionRef = useRef<HTMLDivElement>(null);
   const projectsRef = useRef<HTMLDivElement>(null);
 
@@ -16,7 +17,7 @@ const Projects = () => {
       summary: 'Modernized financial settlement workflows with Spring Boot microservices and resilient AWS integrations.',
       problem: 'Legacy services and file-based integrations slowed delivery and incident recovery.',
       impact: 'Improved release velocity and operational resilience with event-driven processing and contract-first APIs.',
-      image: '/project1.jpg',
+      image: `${baseUrl}project1.jpg`,
       technologies: ['Java 17', 'Spring Boot', 'Kafka', 'AWS S3', 'gRPC'],
       liveUrl: '#',
       githubUrl: 'https://github.com/varunreddy19',
@@ -28,7 +29,7 @@ const Projects = () => {
       summary: 'Built full-stack academic operations modules with Angular and Spring Boot.',
       problem: 'Manual workflows made workload tracking and reporting inconsistent across departments.',
       impact: 'Centralized faculty records and reporting through reusable APIs and dashboard components.',
-      image: '/project2.jpg',
+      image: `${baseUrl}project2.jpg`,
       technologies: ['Angular', 'Spring Boot', 'Node.js', 'MySQL', 'Jenkins'],
       liveUrl: '#',
       githubUrl: 'https://github.com/varunreddy19',
@@ -40,7 +41,7 @@ const Projects = () => {
       summary: 'Re-architected monolithic applications into distributed Spring microservices.',
       problem: 'Monolith architecture caused deployment bottlenecks and difficult scaling under peak load.',
       impact: 'Enabled independent deployments and better throughput using containerized microservices.',
-      image: '/project1.jpg',
+      image: `${baseUrl}project1.jpg`,
       technologies: ['Java', 'Spring Boot', 'Docker', 'Kubernetes', 'REST API'],
       liveUrl: '#',
       githubUrl: 'https://github.com/varunreddy19',

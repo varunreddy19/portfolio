@@ -6,6 +6,7 @@ import { Code2, Briefcase, Users, Award } from 'lucide-react';
 gsap.registerPlugin(ScrollTrigger);
 
 const About = () => {
+  const baseUrl = import.meta.env.BASE_URL;
   const sectionRef = useRef<HTMLDivElement>(null);
   const imageRef = useRef<HTMLDivElement>(null);
   const contentRef = useRef<HTMLDivElement>(null);
@@ -162,7 +163,7 @@ const About = () => {
           >
             <div className="relative overflow-hidden rounded-3xl">
               <img
-                src="/profile-professional.jpg"
+                src={`${baseUrl}profile-professional.jpg`}
                 alt="Varun Reddy"
                 className="w-full h-auto object-cover transition-transform duration-700 group-hover:scale-105"
               />
